@@ -1,4 +1,4 @@
-# Toko Penjualan Ikbar
+# Toko Penjualan Roti Ikbar
 
 Sistem Informasi Penjualan Berbasis Web menggunakan Laravel 12.x dengan Bootstrap dan MySQL.
 
